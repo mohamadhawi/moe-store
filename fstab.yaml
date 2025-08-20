@@ -1,0 +1,7 @@
+mountpoints:
+  /:
+    url: https://content.da.live/mohamadhawi/moe-store/
+    type: markup
+
+folders:
+  /products/: /products/default
